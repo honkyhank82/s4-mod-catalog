@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "match": "AlainBM_SleepNaked_1.18.0.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    },
+    {
+      "match": "Docche - Sex Addiction Mod.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    },
+    {
+      "match": "Khlas_Males_Interactions_1.7.1.WCC.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    },
+    {
+      "match": "Kinkster Mod v3.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    },
+    {
+      "match": "Kinkster Mod v5.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    },
+    {
+      "match": "NisaK_Wicked_Perversions.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    },
+    {
+      "match": "TURBODRIVER_WickedWhims_Scripts.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    },
+    {
+      "match": "XmlInjector_Script_v2.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged as outdated; prefer newer XmlInjector",
+      "action": "disable"
+    },
+    {
+      "match": "XmlInjector_Script_v4.2.ts4script",
+      "matchType": "exact",
+      "status": "incompatible",
+      "reason": "Flagged for incompatibility / testing",
+      "action": "disable"
+    }
+  ]
+}
